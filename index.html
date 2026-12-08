@@ -64,6 +64,7 @@
     .hero-mark::before, .hero-mark::after { content: ""; position: absolute; border: 1px solid #d7b7a7; inset: 13px; }
     .hero-mark::after { inset: 23px; border-color: #e3ddd3; }
     .monogram { position: relative; z-index: 1; font: 500 76px/.9 var(--serif); letter-spacing: -7px; color: var(--accent); padding-right: 7px; }
+    .hero-photo { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
     .hero-mark-label { position: absolute; bottom: 31px; z-index: 2; color: var(--muted); font: 9px/1 var(--mono); letter-spacing: .2em; text-transform: uppercase; }
     .quick-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-bottom: 1px solid var(--line); }
     .fact { padding: 19px 14px 18px 0; min-width: 0; }
@@ -207,6 +208,7 @@
 <div aria-label="Surya Deep Singh monogram" class="hero-mark">
 <div class="monogram">SD</div>
 <div class="hero-mark-label">AI · Research · Engineering</div>
+<img alt="Surya Deep Singh" class="hero-photo" onerror="this.remove()" src="photo.jpg"/>
 </div>
 </div>
 <div aria-label="Profile highlights" class="quick-facts"><div class="fact"><strong>7+ years</strong><span>AI, ML &amp; enterprise engineering</span></div><div class="fact"><strong>2</strong><span>Research publications</span></div><div class="fact"><strong>10+</strong><span>Technical articles &amp; tutorials</span></div><div class="fact"><strong>21+</strong><span>Public GitHub repositories</span></div></div>
@@ -323,14 +325,14 @@
 <p class="section-note">Tutorials and implementation-focused articles on agent interoperability, protocols, observability, and document extraction.</p>
 </div>
 <div class="writing-grid">
-<article class="writing-item"><span class="writing-type">IBM Developer · Tutorial</span><a href="https://developer.ibm.com/tutorials/automated-predictive-maintenance-beeai-watsonx-orchestrate/" rel="noopener" target="_blank">Build an Automated Predictive Maintenance System with BeeAI and watsonx Orchestrate</a><p>Co-authored with Aakriti Aggarwal and Ela Dixit; an observable multi-agent workflow that predicts equipment failures, automates maintenance decisions, and orchestrates enterprise agents.</p></article>
+<article class="writing-item"><span class="writing-type">IBM Developer · Tutorial</span><a href="https://developer.ibm.com/tutorials/automated-predictive-maintenance-beeai-watsonx-orchestrate/" rel="noopener" target="_blank">Build an Automated Predictive Maintenance System with BeeAI and watsonx Orchestrate</a><p>An observable multi-agent workflow that predicts equipment failures, automates maintenance decisions, and orchestrates enterprise agents.</p></article>
 <article class="writing-item"><span class="writing-type">Google A2A · Developer guide</span><a href="https://medium.com/@SuryaDeepSingh/a-developers-deep-dive-into-the-google-a2a-protocol-80dcb83c5014" rel="noopener" target="_blank">A Developer’s Deep Dive into the Google A2A Protocol</a><p>Protocol architecture, agent cards, tasks, messages, artifacts, and implementation patterns.</p></article>
 <article class="writing-item"><span class="writing-type">Google A2A · Overview</span><a href="https://medium.com/@SuryaDeepSingh/beyond-silos-how-google-a2a-is-revolutionizing-ai-c2a770ce321d" rel="noopener" target="_blank">Beyond Silos: How Google A2A Is Revolutionizing AI</a><p>An introduction to agent-to-agent collaboration and interoperable AI systems.</p></article>
 <article class="writing-item"><span class="writing-type">IBM BeeAI · ACP</span><a href="https://medium.com/@SuryaDeepSingh/bridging-the-silos-how-ibm-beeai-agent-communication-protocol-acp-is-revolutionizing-ai-agent-fadb969cfbff" rel="noopener" target="_blank">Bridging the Silos: How ACP Enables Agent Collaboration</a><p>Exploring communication between AI agents through IBM BeeAI ACP.</p></article>
 <article class="writing-item"><span class="writing-type">MCP · Architecture</span><a href="https://medium.com/@SuryaDeepSingh/the-model-context-protocol-mcp-a-universal-interface-for-agentic-ai-1cc94cb9339d" rel="noopener" target="_blank">The Model Context Protocol: A Universal Interface for Agentic AI</a><p>How a common interface connects models with tools, data, and services.</p></article>
-<article class="writing-item"><span class="writing-type">Langfuse · Observability</span><a href="https://medium.com/@SuryaDeepSingh/building-observable-ai-agents-with-langfuse-and-beeai-framework-33e2991b0bf9" rel="noopener" target="_blank">Moving Beyond “Black Box” AI: Building Observable Agents</a><p>Co-authored with Sahith R Shetty; tracing and debugging BeeAI agents with Langfuse.</p></article>
-<article class="writing-item"><span class="writing-type">Document extraction · Collaboration</span><a href="https://medium.com/@ravisrirangam/from-concept-to-code-creating-an-intuitive-text-extraction-framework-part1-b78f56ad10d2" rel="noopener" target="_blank">From Concept to Code: An Intuitive Text Extraction Framework — Part 1</a><p>Collaborative article with Ravi Srirangam, Aishwarya Pradeep, Manoj Jahgirdar, and Suman P.</p></article>
-<article class="writing-item"><span class="writing-type">Document extraction · Collaboration</span><a href="https://medium.com/@aishwaryapradeep/from-concept-to-code-creating-an-intuitive-text-extraction-framework-part-2-0008c310f86d" rel="noopener" target="_blank">From Concept to Code: An Intuitive Text Extraction Framework — Part 2</a><p>Follow-up article in the collaborative text-extraction series.</p></article>
+<article class="writing-item"><span class="writing-type">Langfuse · Observability</span><a href="https://medium.com/@SuryaDeepSingh/building-observable-ai-agents-with-langfuse-and-beeai-framework-33e2991b0bf9" rel="noopener" target="_blank">Moving Beyond “Black Box” AI: Building Observable Agents</a><p>Tracing, debugging, and monitoring BeeAI agents with Langfuse.</p></article>
+<article class="writing-item"><span class="writing-type">Document extraction · Collaboration</span><a href="https://medium.com/@ravisrirangam/from-concept-to-code-creating-an-intuitive-text-extraction-framework-part1-b78f56ad10d2" rel="noopener" target="_blank">From Concept to Code: An Intuitive Text Extraction Framework — Part 1</a><p>Designing a framework for extracting structured text from documents, from concept to implementation.</p></article>
+<article class="writing-item"><span class="writing-type">Document extraction · Collaboration</span><a href="https://medium.com/@aishwaryapradeep/from-concept-to-code-creating-an-intuitive-text-extraction-framework-part-2-0008c310f86d" rel="noopener" target="_blank">From Concept to Code: An Intuitive Text Extraction Framework — Part 2</a><p>Follow-up article in the text-extraction series, covering the framework in more depth.</p></article>
 </div>
 </section>
 <section id="experience">
